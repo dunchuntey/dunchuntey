@@ -9,7 +9,7 @@ If using passion or some kind of long-term spiritual affinity as a metric for de
 - I’m interested in: Music, musicology, making lists, bikes (rides not races), wanting to make little algorithm things related to music that I may lack the coding skills to make.
 - I’m currently interested in: Figuring out how to make myself useful. OSINT.
 - Elsewhere: <br> [Discord](https://discord.com/users/1024378540583571567)
-               <br> [Bandcamp](https://louislaws.bandcamp.com/) <br> [Soundclound](https://soundcloud.com/louislaws)
+               <br> [Bandcamp](https://louislaws.bandcamp.com/) <br> [Soundclound](https://soundcloud.com/louislaws) <br> [The obligatory brief foray into Substacking](https://substack.com/@louislaws)
 - Pronouns: He/Him
 
 <!---
