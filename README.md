@@ -1,10 +1,6 @@
-### All of the below is irrelevant as of a couple of years ago. 
-At the moment I'm continuing to try to try to continue to build on the ideas in my [algorithmic musical scale generator](https://github.com/dunchuntey/skeletons), which basically generates curated [pitch sets](https://en.wikipedia.org/wiki/Set_(music)). The aim is to implement a further handful of variations on this initial concept.
-
-Also, I've started to work on some [simple inversion programs](https://github.com/dunchuntey/transformation), which, where appropriate, I'll hopefully be able to pair up with the above pitch set generation stuff.
-For now we have WIP programs for mirror (or "real") inversion and tonal inversion, and a prerequisite "negative harmony" program.
-
-Given my beginner level in Python, I imagine the code can be improved upon in most ways. Anyone interested is heartily invited to take a look.
+### At the moment 
+I'm continuing to try to try to continue to build on the ideas in my [algorithmic musical scale generator](https://github.com/dunchuntey/skeletons), a beginner-level program I wrote for my CS50P final project. It basically generates curated [pitch sets](https://en.wikipedia.org/wiki/Set_(music)). I'm expanding its scope quite a bit (it prints tab for guitar currently, and some of the pitch sets actually use the specific layout of the guitar as a form of curation, but a guitar is by no means a requirement) and implementing a further handful of variations and fun bonuses.
+This should be live on a site fairly soon.
 
 <!--- ### Otherwise
 If using passion or some kind of long-term spiritual affinity as a metric for defining "what" I am, then I'm a composer (of music), with experience doing so both professionally, semi-professionally, and pseudo-professionally, as well as, more successfully and rewardingly, none of the above.
