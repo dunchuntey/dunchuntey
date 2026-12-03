@@ -1,6 +1,6 @@
 ### At the moment 
 I'm continuing to try to try to continue to build on the ideas in my [algorithmic musical scale generator](https://github.com/dunchuntey/skeletons), a beginner-level program I wrote for my CS50P final project. It basically generates curated [pitch sets](https://en.wikipedia.org/wiki/Set_(music)). I'm expanding its scope quite a bit (it prints tab for guitar currently, and some of the pitch sets actually use the specific layout of the guitar as a form of curation, but a guitar is by no means a requirement) and implementing a further handful of variations and fun bonuses.
-This should be live on a site fairly soon.
+This and more should be live on a site fairly soon.
 
 <!--- ### Otherwise
 If using passion or some kind of long-term spiritual affinity as a metric for defining "what" I am, then I'm a composer (of music), with experience doing so both professionally, semi-professionally, and pseudo-professionally, as well as, more successfully and rewardingly, none of the above.
