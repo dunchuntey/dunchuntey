@@ -1,5 +1,5 @@
 ### At the moment 
-I'm continuing to try to try to continue to build on the ideas in my [algorithmic musical scale generator](https://github.com/dunchuntey/skeletons), a beginner-level program I wrote for my CS50P final project. It basically generates curated [pitch sets](https://en.wikipedia.org/wiki/Set_(music)). I'm expanding its scope quite a bit (it prints tab for guitar currently, and some of the pitch sets actually use the specific layout of the guitar as a form of curation, but a guitar is by no means a requirement) and implementing a further handful of variations and fun bonuses.
+I'm continuing to try to try to continue to build on the ideas in my [algorithmic musical "scale" generator](https://github.com/dunchuntey/skeletons), a beginner-level program I wrote for my CS50P final project. It basically generates curated [pitch sets](https://en.wikipedia.org/wiki/Set_(music)). I'm expanding its scope quite a bit (it prints tab for guitar currently, and some of the pitch sets actually use the specific layout of the guitar as a form of curation, but a guitar is by no means a requirement) and implementing a further handful of variations and fun bonuses.
 This and more should be live on a site fairly soon.
 
 <!--- ### Otherwise
